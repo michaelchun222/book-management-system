@@ -1,0 +1,10 @@
+# Build output
+build/
+
+# Gradle cache
+.gradle/
+.claude/
+
+# IDE and personal config
+.idea/
+*.iml

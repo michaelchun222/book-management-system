@@ -1,0 +1,15 @@
+logging:
+  console:
+    level: INFO
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bookmanagement
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  jooq:
+    sql-dialect: POSTGRES
