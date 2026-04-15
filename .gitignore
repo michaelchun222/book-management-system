@@ -5,6 +5,9 @@ build/
 .gradle/
 .claude/
 
+# Logs
+logs/
+
 # IDE and personal config
 .idea/
 *.iml
